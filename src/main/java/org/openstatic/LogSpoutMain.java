@@ -117,6 +117,7 @@ public class LogSpoutMain
 
     public static void main(String[] args)
     {
+        WindowsConsole.useUtf8();
         JexlFeatures features = new JexlFeatures()
                 .loops(false)
                 .sideEffectGlobal(false)
